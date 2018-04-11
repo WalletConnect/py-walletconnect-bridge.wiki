@@ -1,4 +1,4 @@
-The initial flow is to connect the dapp with the mobile wallet and for the dapp to receive the public wallet addresses of the wallet.
+The initial flow is to connect the dapp with the mobile wallet using a QR code, and for the dapp to receive the public wallet addresses of the wallet.
 
 === Dapp:
 . Selects a bridge server to use
