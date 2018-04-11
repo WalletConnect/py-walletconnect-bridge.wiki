@@ -1,4 +1,3 @@
-== Unsigned transaction details and transaction hash
 === Dapp
 . Generates unsigned transaction details
 . Encrypts transaction details with session private key
