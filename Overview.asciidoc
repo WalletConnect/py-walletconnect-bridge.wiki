@@ -1,6 +1,3 @@
-NOTE: This page is currently under construction.
-
-## Overview
 Wallet Connect is a simple, open protocol for supporting communication between browser-based dapps and mobile wallets without requiring a dapp user to install a browser extension. The protocol is agnostic to specific mobile wallets a user may want to use and enables dapp developers to integrate with multiple wallets through a single implementation.
 
 ### Goals
