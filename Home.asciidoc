@@ -2,7 +2,7 @@ Wallet Connect is a simple solution that bridges communication between browser-b
 
 ---
 
-### Goals
+=== Goals
 
 * [*] enable users to use their mobile wallets with dapps without having to install a browser extension
 * [*] enable users to use the wallet of their choice without worrying about which dapps have integrated with which wallets
@@ -12,13 +12,13 @@ Wallet Connect is a simple solution that bridges communication between browser-b
 
 ---
 
-### Components
+=== Components
 Bridge server:: Ephemeral session management server to facilitate the passing of information between a dapp and a mobile wallet. A dapp can choose which bridge server to use.
 Wallet push server:: Manages push notifications to a mobile wallet. This server is maintained by the wallet if they choose to provide push notification functionality to their users. Wallets can implement their own rate-limiting logic.
 
 ---
 
-### Data being transferred between a dapp and a mobile wallet:
+=== Data being transferred between a dapp and a mobile wallet:
 * Public wallet address(es) from mobile wallet to dapp
 * Unsigned transaction details from dapp to mobile wallet
 * Transaction hash from mobile wallet to dapp
