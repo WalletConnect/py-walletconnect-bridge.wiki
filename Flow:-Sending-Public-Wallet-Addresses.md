@@ -1,13 +1,14 @@
-## Public wallet address(es)
+The initial flow is to connect the dapp with the mobile wallet and for the dapp to receive the public wallet addresses of the wallet.
+
 ### Dapp:
-1. Has selected a bridge to use
-2. Requests a unique session token from the bridge
+1. Selects a bridge server to use
+2. Requests a unique session token from the bridge server
 3. Generates a unique private key for this session
 4. Creates a pairing QR code which holds:
-    * bridge domain
+    * bridge server domain
     * unique session token
     * dapp's session private key
-5. Begins long-polling bridge for the connecting mobile wallet's details using the unique session token
+5. Begins long-polling the bridge server for the connecting mobile wallet's details using the unique session token
 
 ### Mobile wallet:
 1. Scans in the QR code
